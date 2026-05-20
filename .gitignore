@@ -1,0 +1,9 @@
+config.py
+
+trades.csv
+
+__pycache__/
+
+.ipynb_checkpoints/
+
+.env
